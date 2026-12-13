@@ -1,4 +1,4 @@
-## Hello stranger! Here's a little about me!
+## Hi there reader!
 
 - My name is Hera :D
 - I'm an undergraduate student and biology major 
